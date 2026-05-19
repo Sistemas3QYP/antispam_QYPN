@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    margin: auto;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%);
+    min-height: 100vh;
+    padding-top: 40px;
+}
+
+.logo-img {
+    display: block;
+    margin: 0 auto 20px;
+    max-width: 305px;
+    max-height: 305px;
+    height: auto;
+}
+
+.img-center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.container {
+    max-width: 520px;
+}
+
+.alert-message {
+    background: #f0fdf4;
+    border: 1px solid #86efac;
+    border-left: 6px solid #21e268;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 25px auto;
+    width: 90%;
+}
+
+.alert-message h2 {
+    color: #e81713;
+    margin-bottom: 12px;
+}
+
+.info-box {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 25px auto;
+    width: 90%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.info-box > b {
+    text-decoration: underline;
+}
+
+.email-notice {
+    background: #fefce8;
+    border: 1px solid #fde047;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin: 20px auto;
+    width: 90%;
+}
+
+/* Pie de página con advertencia legal para prueba */
+.footer-note {
+    font-size: 0.7rem;
+    text-align: center;
+    color: #6c7a89;
+    border-top: 3px solid #e2e8f0;
+    padding-top: 18px;
+    margin-top: 24px;
+}

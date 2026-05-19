@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QYPN - Enlace Activado</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Logo -->
+        <div class="img-center">
+            <img src="Logo_QYPN.webp" alt="Logo QYPN" class="logo-img">
+        </div>
+
+        <div class="alert-message">
+            <h2>😨 ¡Oh no! Has hecho clic en un link que ha secuestrado tu información.</h2>
+            <p>Pero tranquilo, esto ha sido una simulación de un ataque de suplantación de identidad controlada por el
+                departamento
+                de TI de QYPN.
+            </p>
+            <br>
+            <h3>¿Qué acaba de pasar?</h3>
+            <p>En un ataque real, al hacer clic en un enlace como este, un atacante podría:</p>
+            <ul style="margin-left: 20px; line-height: 1.6;">
+                <li>Robar tus credenciales</li>
+                <li>Instalar malware en tu dispositivo</li>
+                <li>Acceder a información sensible de la empresa</li>
+            </ul>
+        </div>
+
+        <div class="info-box">
+            📧 <strong>Pronto recibirás un correo electrónico</strong> con la información del entrenamiento <b>(de carácter obligatorio y necesario)</b>  
+            para la concientización en ciberseguridad y cómo identificar este tipo de ataques.
+        </div>
+
+        <div class="footer-note">
+            🌐 Entorno de formación en ciberseguridad por parte del departamento de TI de QYPN •
+            Esta es una prueba interna autorizada • Nunca compartas tus credenciales reales.
+        </div>
+    </div>
+
+    <script>
+        // Pequeño efecto de "procesando" al cargar
+        document.addEventListener("DOMContentLoaded", () => {
+            const message = document.querySelector('.alert-message');
+            message.style.opacity = "0";
+
+            setTimeout(() => {
+                message.style.transition = "opacity 0.8s ease";
+                message.style.opacity = "1";
+            }, 300);
+        });
+    </script>
+</body>
+
+</html>
